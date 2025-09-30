@@ -20,14 +20,14 @@ def read_requirements():
         return [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="adaptive-weighted-loss-recommendations",
+    name="adaptive-loss-sparse-domains",
     version="1.0.0",
     author="Akshay Mittal, Vinay Venkatesh",
     author_email="akshay.mittal@ieee.org, vinay.venkatesh@ieee.org",
     description="Adaptive Weighted Loss for Sequential Recommendations on Sparse Domains",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/adaptive-weighted-loss-recommendations",
+    url="https://github.com/akshaymittal143/adaptive-loss-sparse-domains",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -68,8 +68,8 @@ setup(
     },
     keywords="recommendation-systems, sequential-modeling, transformer, deep-learning, pytorch",
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/adaptive-weighted-loss-recommendations/issues",
-        "Source": "https://github.com/yourusername/adaptive-weighted-loss-recommendations",
-        "Documentation": "https://github.com/yourusername/adaptive-weighted-loss-recommendations#readme",
+        "Bug Reports": "https://github.com/akshaymittal143/adaptive-loss-sparse-domains/issues",
+        "Source": "https://github.com/akshaymittal143/adaptive-loss-sparse-domains",
+        "Documentation": "https://github.com/akshaymittal143/adaptive-loss-sparse-domains#readme",
     },
 )

@@ -40,8 +40,8 @@ Our empirical validation on the MovieLens 25M Dataset shows significant improvem
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/adaptive-weighted-loss-recommendations.git
-   cd adaptive-weighted-loss-recommendations
+   git clone https://github.com/akshaymittal143/adaptive-loss-sparse-domains.git
+   cd adaptive-loss-sparse-domains
    ```
 
 2. **Create a virtual environment:**
@@ -101,7 +101,7 @@ python main.py \
 ## 📁 Project Structure
 
 ```
-adaptive-weighted-loss-recommendations/
+adaptive-loss-sparse-domains/
 ├── main.py                 # Main training and evaluation script
 ├── model.py               # Model definitions (PinnerFormer, DynamicWeightedLoss)
 ├── data_handler.py        # Data preprocessing and dataset utilities
